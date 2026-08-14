@@ -1,0 +1,259 @@
+/* ─── goodboy portfolio · lavenderslushee-inspired ─── */
+
+:root {
+  --bg: #faf8f5;
+  --bg-warm: #f5f0eb;
+  --text: #2d2a26;
+  --text-muted: #6b6560;
+  --accent: #8b7b9e;
+  --accent-light: #c4b5d4;
+  --border: #e8e2dc;
+  --shadow: rgba(139, 123, 158, 0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Syne", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Layout ─── */
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+/* ─── Identity ─── */
+
+.identity {
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+  font-weight: 400;
+}
+
+/* ─── Intro ─── */
+
+.intro {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.intro .counter {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.intro p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+/* ─── Hub ─── */
+
+.hub {
+  margin-bottom: 2.5rem;
+}
+
+.hub-title {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: lowercase;
+  margin-bottom: 0.75rem;
+}
+
+.hub-links {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.hub-link {
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.hub-link:hover {
+  transform: scale(1.15);
+  opacity: 0.8;
+}
+
+.hub-link:active {
+  transform: scale(0.95);
+}
+
+/* ─── Whats new ─── */
+
+.whats-new {
+  margin-bottom: 2.5rem;
+}
+
+.whats-new h2 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: lowercase;
+  margin-bottom: 0.75rem;
+}
+
+.project-list {
+  list-style: none;
+}
+
+.project-list li {
+  margin: 0.25rem 0;
+}
+
+.project-list a {
+  font-size: 0.95rem;
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.project-list a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent-light);
+}
+
+/* ─── Playful footer ─── */
+
+.playful {
+  margin-top: auto;
+}
+
+.play-link {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.play-link:hover {
+  color: var(--accent);
+}
+
+/* ─── Hub sub-pages ─── */
+
+.page {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  text-align: left;
+}
+
+.page-header {
+  margin-bottom: 2rem;
+}
+
+.page-header .back {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-bottom: 1rem;
+  display: inline-block;
+  transition: color 0.2s ease;
+}
+
+.page-header .back:hover {
+  color: var(--accent);
+}
+
+.page h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.page-content {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.page-content p {
+  margin-bottom: 1rem;
+}
+
+.page-content a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.page-content a:hover {
+  border-bottom-color: var(--accent-light);
+}
+
+/* ─── Work grid ─── */
+
+.work-grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.work-item {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.work-item:hover {
+  border-color: var(--accent-light);
+  box-shadow: 0 4px 12px var(--shadow);
+}
+
+.work-item a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.work-item h3 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.work-item p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
